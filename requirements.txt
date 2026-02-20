@@ -1,0 +1,14 @@
+streamlit
+plotly
+pandas
+numpy
+sqlalchemy
+wordcloud
+prophet
+requests
+python-dotenv
+openai         
+google-genai   
+google-auth      
+fastapi
+reportlab
